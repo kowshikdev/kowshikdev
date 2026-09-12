@@ -6,7 +6,7 @@
 
 **Agentic AI Systems Engineer** — I design how agents *think*: reasoning flows, tool-call orchestration, and multi-agent architecture.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-kowshikdev.github.io-000?style=flat-square&logo=vercel&logoColor=white)](https://kowshikdev.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--kowshikdev.vercel.app-000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-kowshikdev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kowshik_Padala-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kowshik-padala-636165249/)
 [![Email](https://img.shields.io/badge/Email-padalakowshik%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:padalakowshik@gmail.com)
 
