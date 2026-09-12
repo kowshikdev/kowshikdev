@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/avatar.png" width="140" height="140" style="border-radius:50%;" alt="Kowshik Padala" />
+
 # Kowshik Padala
 
 **Agentic AI Systems Engineer** — I design how agents *think*: reasoning flows, tool-call orchestration, and multi-agent architecture.
@@ -14,9 +16,11 @@
 
 ### About
 
-I build production-grade agentic AI systems — from prompt design and agent evaluation through deployment. Currently an **Associate III – Data Science at UST Global**, architecting AI-driven SDLC automation that integrates LLMs with enterprise DevOps tooling for autonomous workflow execution and release management.
+I build production-grade agentic AI systems — from prompt design and agent evaluation through deployment.
 
-B.Tech in Computer Science, Amrita Vishwa Vidyapeetham (2022–2026), CGPA 8.99/10.
+<img src="assets/ust.jpg" width="20" height="20" valign="middle" /> Currently **Associate III – Data Science at UST Global**, architecting AI-driven SDLC automation that integrates LLMs with enterprise DevOps tooling for autonomous workflow execution and release management.
+
+<img src="assets/amrita.png" width="20" height="20" valign="middle" /> B.Tech in Computer Science, Amrita Vishwa Vidyapeetham (2022–2026), CGPA 8.99/10.
 
 - 🧠 Multi-agent orchestration with **LangGraph**, ReAct-pattern agents, and intent-routing "super-graphs"
 - 🛡️ Governance-first design — PII redaction, token budgeting, deterministic guardrails around LLM actions
