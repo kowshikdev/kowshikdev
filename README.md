@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="140" height="140" style="border-radius:50%;" alt="Kowshik Padala" />
-
 # Kowshik Padala
 
 **Agentic AI Systems Engineer** — I design how agents *think*: reasoning flows, tool-call orchestration, and multi-agent architecture.
